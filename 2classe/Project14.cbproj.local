@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+  <Transactions>
+    <Transaction>2025/11/23 08:56:45.279,=C:\Users\pc\Documents\Embarcadero\Studio\Projets\Project14PCH1.h</Transaction>
+    <Transaction>2025/11/23 08:56:45.992,=C:\Users\pc\Documents\Embarcadero\Studio\Projets\Unit4.cpp</Transaction>
+    <Transaction>2025/11/23 09:02:14.575,=C:\Users\pc\Documents\Embarcadero\Studio\Projets\Unit5.cpp</Transaction>
+    <Transaction>2025/11/23 09:04:39.927,C:\Users\pc\Documents\Embarcadero\Studio\Projets\cour.cpp=C:\Users\pc\Documents\Embarcadero\Studio\Projets\Unit5.cpp</Transaction>
+    <Transaction>2025/11/23 09:04:39.927,C:\Users\pc\Documents\Embarcadero\Studio\Projets\cour.h=C:\Users\pc\Documents\Embarcadero\Studio\Projets\Unit5.h</Transaction>
+    <Transaction>2025/11/23 09:04:49.266,=C:\Users\pc\Documents\Embarcadero\Studio\Projets\Unit5.cpp</Transaction>
+    <Transaction>2025/11/23 09:05:55.452,C:\Users\pc\Documents\Embarcadero\Studio\Projets\staire.cpp=C:\Users\pc\Documents\Embarcadero\Studio\Projets\Unit5.cpp</Transaction>
+    <Transaction>2025/11/23 09:05:55.452,C:\Users\pc\Documents\Embarcadero\Studio\Projets\staire.h=C:\Users\pc\Documents\Embarcadero\Studio\Projets\Unit5.h</Transaction>
+    <Transaction>2025/11/23 09:13:07.498,C:\Users\pc\Documents\Embarcadero\Studio\Projets\stagiaires.h=C:\Users\pc\Documents\Embarcadero\Studio\Projets\staire.h</Transaction>
+    <Transaction>2025/11/23 09:13:07.498,C:\Users\pc\Documents\Embarcadero\Studio\Projets\stagiaires.cpp=C:\Users\pc\Documents\Embarcadero\Studio\Projets\staire.cpp</Transaction>
+    <Transaction>2025/11/23 10:23:16.169,C:\Users\pc\Documents\Embarcadero\Studio\Projets\stagiaire.cpp=C:\Users\pc\Documents\Embarcadero\Studio\Projets\stagiaires.cpp</Transaction>
+    <Transaction>2025/11/23 10:23:16.169,C:\Users\pc\Documents\Embarcadero\Studio\Projets\stagiaire.h=C:\Users\pc\Documents\Embarcadero\Studio\Projets\stagiaires.h</Transaction>
+    <Transaction>2025/11/23 10:23:44.231,C:\Users\pc\Documents\Embarcadero\Studio\Projets\stagiaires.h=C:\Users\pc\Documents\Embarcadero\Studio\Projets\stagiaire.h</Transaction>
+    <Transaction>2025/11/23 10:23:44.231,C:\Users\pc\Documents\Embarcadero\Studio\Projets\stagiaires.cpp=C:\Users\pc\Documents\Embarcadero\Studio\Projets\stagiaire.cpp</Transaction>
+    <Transaction>2025/11/23 11:53:30.530,C:\Users\pc\Documents\Embarcadero\Studio\Projets\2classe\Unit4.cpp=C:\Users\pc\Documents\Embarcadero\Studio\Projets\Unit4.cpp</Transaction>
+    <Transaction>2025/11/23 11:53:30.530,C:\Users\pc\Documents\Embarcadero\Studio\Projets\2classe\Unit4.h=C:\Users\pc\Documents\Embarcadero\Studio\Projets\Unit4.h</Transaction>
+    <Transaction>2025/11/23 11:53:30.530,C:\Users\pc\Documents\Embarcadero\Studio\Projets\2classe\Unit4.dfm=C:\Users\pc\Documents\Embarcadero\Studio\Projets\Unit4.dfm</Transaction>
+    <Transaction>2025/11/23 11:53:32.127,C:\Users\pc\Documents\Embarcadero\Studio\Projets\2classe\cour.h=C:\Users\pc\Documents\Embarcadero\Studio\Projets\cour.h</Transaction>
+    <Transaction>2025/11/23 11:53:32.127,C:\Users\pc\Documents\Embarcadero\Studio\Projets\2classe\cour.cpp=C:\Users\pc\Documents\Embarcadero\Studio\Projets\cour.cpp</Transaction>
+    <Transaction>2025/11/23 11:53:33.654,C:\Users\pc\Documents\Embarcadero\Studio\Projets\2classe\stagiaires.h=C:\Users\pc\Documents\Embarcadero\Studio\Projets\stagiaires.h</Transaction>
+    <Transaction>2025/11/23 11:53:33.654,C:\Users\pc\Documents\Embarcadero\Studio\Projets\2classe\stagiaires.cpp=C:\Users\pc\Documents\Embarcadero\Studio\Projets\stagiaires.cpp</Transaction>
+    <Transaction>2025/11/23 11:53:35.601,C:\Users\pc\Documents\Embarcadero\Studio\Projets\2classe\Project14PCH1.h=C:\Users\pc\Documents\Embarcadero\Studio\Projets\Project14PCH1.h</Transaction>
+    <Transaction>2025/11/23 11:53:37.484,C:\Users\pc\Documents\Embarcadero\Studio\Projets\2classe\Project14.cbproj=C:\Users\pc\Documents\Embarcadero\Studio\Projets\Project14.cbproj</Transaction>
+  </Transactions>
+</BorlandProject>

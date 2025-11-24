@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2025/11/23 11:55:51.000.119,=C:\Users\pc\Documents\Embarcadero\Studio\Projets\Unit4.cpp</Transaction>
+    <Transaction>2025/11/23 11:55:51.000.054,=C:\Users\pc\Documents\Embarcadero\Studio\Projets\Project14PCH1.h</Transaction>
+    <Transaction>2025/11/23 11:56:13.000.983,C:\Users\pc\Documents\Embarcadero\Studio\Projets\Unit4.cpp=C:\Users\pc\Documents\Embarcadero\Studio\Projets\2classe\Unit1.cpp</Transaction>
+    <Transaction>2025/11/23 11:56:13.000.983,C:\Users\pc\Documents\Embarcadero\Studio\Projets\Unit4.h=C:\Users\pc\Documents\Embarcadero\Studio\Projets\2classe\Unit1.h</Transaction>
+    <Transaction>2025/11/23 11:56:13.000.983,C:\Users\pc\Documents\Embarcadero\Studio\Projets\Unit4.dfm=C:\Users\pc\Documents\Embarcadero\Studio\Projets\2classe\Unit1.dfm</Transaction>
+    <Transaction>2025/11/23 11:56:22.000.153,C:\Users\pc\Documents\Embarcadero\Studio\Projets\Project14PCH1.h=C:\Users\pc\Documents\Embarcadero\Studio\Projets\2classe\Project1PCH1.h</Transaction>
+    <Transaction>2025/11/23 11:56:31.000.226,C:\Users\pc\Documents\Embarcadero\Studio\Projets\Project14.cbproj=C:\Users\pc\Documents\Embarcadero\Studio\Projets\2classe\Project1.cbproj</Transaction>
+    <Transaction>2025/11/23 11:56:51.000.987,=C:\Users\pc\Documents\Embarcadero\Studio\Projets\2classe\cour.cpp</Transaction>
+    <Transaction>2025/11/23 11:56:52.000.001,=C:\Users\pc\Documents\Embarcadero\Studio\Projets\2classe\stagiaires.cpp</Transaction>
+  </Transactions>
+</BorlandProject>
